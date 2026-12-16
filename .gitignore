@@ -1,0 +1,9 @@
+# Kompilierte Java-Dateien
+*.class
+bin/
+target/
+out/
+
+# Lokale IDE-/Editor-Dateien (falls nicht benötigt)
+.DS_Store
+Thumbs.db
